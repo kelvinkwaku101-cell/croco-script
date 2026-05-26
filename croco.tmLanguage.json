@@ -1,0 +1,9 @@
+{
+  "scopeName": "source.croco",
+  "patterns": [
+    {
+      "match": "\\b(w|if|end|repeat|make)\\b",
+      "name": "keyword.control.croco"
+    }
+  ]
+}
